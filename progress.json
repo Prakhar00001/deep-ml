@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:42:48.806Z",
+  "generated_at": "2026-12-02T14:56:21.797Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -91,6 +91,19 @@
       "last_pushed_at": "2026-12-01T16:42:46.901Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:1000": {
+      "kind": "problem",
+      "id": "1000",
+      "title": "Backward Pass of Tensor Reshape",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1000",
+      "path": "problems/1000-backward-pass-of-tensor-reshape",
+      "first_solved_at": "2026-12-02T14:56:19.642Z",
+      "last_pushed_at": "2026-12-02T14:56:19.642Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
